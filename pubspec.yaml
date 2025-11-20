@@ -17,7 +17,7 @@ dependencies:
   intl: ^0.20.2
   dio: ^5.4.0
   flutter_riverpod: ^2.4.9
-  freezed_annotation: ^2.4.1
+  freezed_annotation: ^3.1.0
   json_annotation: ^4.9.0
 
 dev_dependencies:
@@ -26,10 +26,10 @@ dev_dependencies:
     sdk: flutter
   mocktail: ^1.0.4
   very_good_analysis: ^10.0.0
-  build_runner: ^2.4.9
+  build_runner: ^2.6.1
   flutter_gen_runner: ^5.5.0+1
-  freezed: ^2.4.6
-  json_serializable: ^6.7.1
+  freezed: ^3.2.3
+  json_serializable: ^6.11.2
   flutter_launcher_icons: ^0.14.4
 
 flutter:
